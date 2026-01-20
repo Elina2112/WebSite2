@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мои заметки</title>
+</head>
+<body>
+ <h1>Мои заметки</h1>
+    <p>Пользователь: {{ request.user.username }}</p>
+
+    {% for note in notes %}
+        <p class="my-note">{{ note.text }}</p>
+    {% empty %}
+        <p>У вас пока нет заметок</p>
+    {% endfor %}
+
+    <br>
+    <a href="/add_note/">Добавить заметку</a> |
+    <a href="/logout/">Выйти</a>
+</body>
+</html>

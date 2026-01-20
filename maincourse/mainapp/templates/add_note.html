@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Добавить заметку</title>
+</head>
+<body>
+<h1>Добавить заметку</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <textarea name="note-text" rows="5" cols="50" placeholder="Введите текст заметки" required></textarea><br>
+        <button type="submit">Добавить</button>
+    </form>
+    <br>
+    <a href="/notes/">Вернуться к заметкам</a>
+</body>
+</html>
